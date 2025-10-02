@@ -1,5 +1,5 @@
 # my_profile
-# my_profile
+
 # 👋 Hi, I'm Rashmi Karpe
 
 🔎 **Design Verification Trainee | SystemVerilog • UVM • Python**  
